@@ -1,0 +1,10 @@
+[shelly]
+# Server of the account the device is registered to
+# (Shelly app: Settings -> Home settings -> Cloud -> Key)
+server = https://shelly-XX-eu.shelly.cloud
+# Device ID, as shown in the device details in the Shelly app
+id = XXXXXXXXXXXX
+# Authorization cloud key - keep it secret, it grants access to all devices on the account
+auth_key = YOUR_KEY
+# Optional: append errors here (Home Assistant does not show stderr). Path relative to this script.
+# log_file = shellyOne.log
